@@ -1,0 +1,28 @@
+{
+  "name": "pingroom-starter-circuit-breaker-replay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Replay a serialized request trace after an attributed PingRoom circuit breaker profile choice.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js run",
+    "connect": "node src/cli.js connect",
+    "inspect": "node src/cli.js inspect",
+    "status": "node src/cli.js status",
+    "report": "node src/cli.js report",
+    "find-id": "node src/cli.js find",
+    "recover": "node src/cli.js recover",
+    "demo": "node src/demo.js",
+    "test": "node --test",
+    "preview": "node src/cli.js preview",
+    "export": "node src/cli.js export",
+    "validate": "node src/cli.js preview"
+  },
+  "dependencies": {
+    "@pingroom/sdk": "0.9.0"
+  },
+  "license": "MIT"
+}

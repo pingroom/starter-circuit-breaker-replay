@@ -1,0 +1,80 @@
+{
+  "traceId": "service-trace",
+  "title": "Review breaker profile",
+  "context": "Use the profile documented for this serial trace.",
+  "attempts": [
+    {
+      "id": "request-1",
+      "atMs": 0,
+      "outcome": "failure"
+    },
+    {
+      "id": "request-2",
+      "atMs": 1,
+      "outcome": "success"
+    },
+    {
+      "id": "request-3",
+      "atMs": 2,
+      "outcome": "failure"
+    },
+    {
+      "id": "request-4",
+      "atMs": 3,
+      "outcome": "failure"
+    },
+    {
+      "id": "request-5",
+      "atMs": 4,
+      "outcome": "success"
+    },
+    {
+      "id": "request-6",
+      "atMs": 13,
+      "outcome": "success"
+    },
+    {
+      "id": "request-7",
+      "atMs": 14,
+      "outcome": "failure"
+    },
+    {
+      "id": "request-8",
+      "atMs": 24,
+      "outcome": "success"
+    },
+    {
+      "id": "request-9",
+      "atMs": 25,
+      "outcome": "success"
+    },
+    {
+      "id": "request-10",
+      "atMs": 26,
+      "outcome": "failure"
+    },
+    {
+      "id": "request-11",
+      "atMs": 27,
+      "outcome": "success"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "reference": "Runbook section 2",
+      "failureThreshold": 2,
+      "cooldownMs": 10,
+      "probeSuccesses": 2
+    },
+    {
+      "id": "cautious",
+      "label": "Cautious",
+      "reference": "Runbook section 3",
+      "failureThreshold": 1,
+      "cooldownMs": 20,
+      "probeSuccesses": 1
+    }
+  ]
+}
